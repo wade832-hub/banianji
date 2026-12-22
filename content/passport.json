@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "stamps": [
+    {
+      "id": "stamp-fenqihu",
+      "spotId": "fenqihu-station",
+      "name": "奮起湖",
+      "line": "半山腰的火車",
+      "how": "到過奮起湖車站周邊，就能自行按章；不需GPS。"
+    },
+    {
+      "id": "stamp-fenqihu-forest",
+      "spotId": "fenqihu-forest-trail",
+      "name": "奮起湖步道",
+      "line": "走一段杉林",
+      "how": "走過今天選的一段森林步道，就能自行按章；不必走完全程，不需GPS。"
+    },
+    {
+      "id": "stamp-shizhuo",
+      "spotId": "shizhuo-xia-trail",
+      "name": "石棹",
+      "line": "茶園邊看山",
+      "how": "看過霞之道周邊茶園，就能自行按章；陰天也算，不需GPS。"
+    },
+    {
+      "id": "stamp-alishan",
+      "spotId": "alishan-station",
+      "name": "阿里山",
+      "line": "山上的木造大站",
+      "how": "到過阿里山車站，就能自行按章；不需GPS。"
+    },
+    {
+      "id": "stamp-zhushan",
+      "spotId": "zhushan-sunrise",
+      "name": "祝山",
+      "line": "平台等天亮",
+      "how": "到過祝山觀日平台，就能自行按章；沒看到太陽也算，不需GPS。"
+    },
+    {
+      "id": "stamp-zhaoping",
+      "spotId": "zhaoping-station",
+      "name": "沼平",
+      "line": "百年車站新站房",
+      "how": "到過沼平車站，就能自行按章；不需GPS。"
+    },
+    {
+      "id": "stamp-tashan",
+      "spotId": "mianyue-tashan",
+      "name": "塔山車站",
+      "line": "休息再看站牌",
+      "how": "僅限安全休息點或回到沼平後自行補按；不在橋梁、隧道、崩塌處或行走時操作，不需GPS。"
+    },
+    {
+      "id": "stamp-shihou",
+      "spotId": "mianyue-shihou",
+      "name": "石猴車站",
+      "line": "停好再記一筆",
+      "how": "安全抵達者僅在安全休息點或回到沼平後自行補按；未抵達可留白，不為集章續走，不需GPS。"
+    }
+  ]
+}

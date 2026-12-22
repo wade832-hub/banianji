@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "sample": true,
+  "sampleNote": "示範內容：照片是維基共享資源的公開照片，人名與句子是示範。旅行後換成你們的照片與文字，並把 sample 改成 false。",
+  "place": "阿里山",
+  "route": "奮起湖・石棹・祝山・眠月線",
+  "cover": {
+    "photo": "sample-clouds.jpg",
+    "caption": "1/17 清晨，祝山"
+  },
+  "chapters": [
+    {
+      "stopId": "d1-fenqihu",
+      "title": "奮起湖",
+      "date": "2027-01-16",
+      "text": "",
+      "photos": []
+    },
+    {
+      "stopId": "d1-shizhuo",
+      "title": "石棹霞之道",
+      "date": "2027-01-16",
+      "text": "",
+      "photos": []
+    },
+    {
+      "stopId": "d2-sunrise",
+      "title": "祝山日出",
+      "date": "2027-01-17",
+      "text": "（示範）在這裡寫一兩句當下發生的事。",
+      "photos": [
+        {
+          "file": "sample-clouds.jpg",
+          "caption": "雲海",
+          "by": "示範"
+        }
+      ]
+    },
+    {
+      "stopId": "d2-zhaoping",
+      "title": "沼平",
+      "date": "2027-01-17",
+      "text": "下車、吃早餐、點名。",
+      "photos": [
+        {
+          "file": "sample-zhaoping.jpg",
+          "caption": "沼平車站",
+          "by": "示範"
+        }
+      ]
+    },
+    {
+      "stopId": "d2-tashan",
+      "title": "眠月線",
+      "date": "2027-01-17",
+      "text": "枕木、隧道、一座接一座的橋。",
+      "photos": [
+        {
+          "file": "sample-tracks.jpg",
+          "caption": "舊鐵道",
+          "by": "示範"
+        },
+        {
+          "file": "sample-bridge.jpg",
+          "caption": "隧道口的橋",
+          "by": "示範"
+        },
+        {
+          "file": "sample-cedar.jpg",
+          "caption": "霧裡的柳杉",
+          "by": "示範"
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "p1",
+      "name": "小明",
+      "photo": "sample-tracks.jpg",
+      "line": "我以為眠月線就是走鐵軌，結果一直在過隧道跟橋。",
+      "moment": "過完最後一座橋回頭看"
+    },
+    {
+      "id": "p2",
+      "name": "阿哲",
+      "photo": "sample-clouds.jpg",
+      "line": "凌晨四點起床，值得。",
+      "moment": "祝山上大家同時安靜的那幾秒"
+    }
+  ],
+  "credits": [
+    {
+      "file": "sample-clouds.jpg",
+      "text": "Rasputinemark, CC BY-SA 4.0, Wikimedia Commons"
+    },
+    {
+      "file": "sample-zhaoping.jpg",
+      "text": "CEphoto, Uwe Aranas, CC BY-SA 3.0, Wikimedia Commons"
+    },
+    {
+      "file": "sample-tracks.jpg",
+      "text": "Felix Filnkoessl, CC BY-SA 2.0, Wikimedia Commons"
+    },
+    {
+      "file": "sample-bridge.jpg",
+      "text": "Hermesli, CC BY-SA 4.0, Wikimedia Commons"
+    },
+    {
+      "file": "sample-cedar.jpg",
+      "text": "LinChunShan, CC BY-SA 4.0, Wikimedia Commons"
+    }
+  ]
+}

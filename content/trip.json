@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "group": {
+    "name": "半年集",
+    "size": 12,
+    "note": "全團 12 人，每趟參加的人不一定；本趟名單填在 members（只放名字；電話放後台「分組」）"
+  },
+  "id": "2027-01-alishan",
+  "issue": 1,
+  "title": "阿里山兩天一夜",
+  "dates": [
+    "2027-01-16",
+    "2027-01-17"
+  ],
+  "people": 11,
+  "members": [],
+  "cars": 3,
+  "source": "00_行程/阿里山兩天一夜行程.txt（2026-12-21 版）",
+  "days": [
+    {
+      "day": 1,
+      "date": "2027-01-16",
+      "label": "1/16（六）奮起湖、石棹夕陽、入住阿里山"
+    },
+    {
+      "day": 2,
+      "date": "2027-01-17",
+      "label": "1/17（日）祝山日出、眠月線"
+    }
+  ],
+  "stops": [
+    {
+      "id": "d1-depart",
+      "day": 1,
+      "time": "08:00",
+      "title": "集合、自駕出發",
+      "place": "待確認",
+      "meet": "待確認",
+      "note": "3 台車",
+      "area": null
+    },
+    {
+      "id": "d1-fenqihu",
+      "day": 1,
+      "time": "11:30",
+      "title": "奮起湖：午餐、老街與車站",
+      "place": "奮起湖",
+      "meet": "待確認",
+      "note": "",
+      "area": "fenqihu"
+    },
+    {
+      "id": "d1-fenqihu-walk",
+      "day": 1,
+      "time": "13:00",
+      "title": "奮起湖散步、森林步道、下午茶",
+      "place": "奮起湖",
+      "meet": "15:30 回停車處",
+      "note": "自由活動到 15:30",
+      "area": "fenqihu"
+    },
+    {
+      "id": "d1-to-shizhuo",
+      "day": 1,
+      "time": "15:30",
+      "title": "開車前往石棹、停車",
+      "place": "石棹",
+      "meet": "",
+      "note": "",
+      "area": null
+    },
+    {
+      "id": "d1-shizhuo",
+      "day": 1,
+      "time": "16:00",
+      "title": "霞之道散步、茶園夕陽、合照",
+      "place": "石棹霞之道",
+      "meet": "17:40 回停車處",
+      "note": "天氣不好就提早入住；16:30 確認隔天觀日列車公告",
+      "area": "shizhuo"
+    },
+    {
+      "id": "d1-checkin",
+      "day": 1,
+      "time": "18:00",
+      "title": "前往阿里山、入住、晚餐",
+      "place": "阿里山國家森林遊樂區",
+      "meet": "",
+      "note": "飯店待確認",
+      "area": "alishan"
+    },
+    {
+      "id": "d1-briefing",
+      "day": 1,
+      "time": "晚餐後",
+      "title": "眠月線行前簡報",
+      "place": "住宿處",
+      "meet": "",
+      "note": "簡報後早點睡",
+      "area": null
+    },
+    {
+      "id": "d2-sunrise",
+      "day": 2,
+      "time": "清晨",
+      "title": "祝山日出",
+      "place": "祝山",
+      "meet": "依觀日列車班次",
+      "note": "早餐與健行裝備帶上車；先退房或行李放車上",
+      "area": "zhushan"
+    },
+    {
+      "id": "d2-zhaoping",
+      "day": 2,
+      "time": "日出後",
+      "title": "搭回程列車，沼平下車；早餐、整隊",
+      "place": "沼平車站",
+      "meet": "沼平車站",
+      "note": "停靠班次待確認",
+      "area": "alishan"
+    },
+    {
+      "id": "d2-tashan",
+      "day": 2,
+      "time": "09:30",
+      "title": "塔山車站附近評估",
+      "place": "塔山車站",
+      "meet": "",
+      "note": "看體力、天氣、路況",
+      "area": "mianyue"
+    },
+    {
+      "id": "d2-shihou",
+      "day": 2,
+      "time": "11:30",
+      "title": "石猴車站：午餐、休息",
+      "place": "石猴車站",
+      "meet": "",
+      "note": "不以抵達石猴為必要目標",
+      "area": "mianyue"
+    },
+    {
+      "id": "d2-turn",
+      "day": 2,
+      "time": "12:00",
+      "title": "最晚折返",
+      "place": "",
+      "meet": "",
+      "note": "必要時提前折返",
+      "area": "mianyue"
+    },
+    {
+      "id": "d2-back",
+      "day": 2,
+      "time": "16:00",
+      "title": "回到沼平",
+      "place": "沼平車站",
+      "meet": "",
+      "note": "",
+      "area": "alishan"
+    },
+    {
+      "id": "d2-home",
+      "day": 2,
+      "time": "17:00",
+      "title": "下山返程",
+      "place": "",
+      "meet": "",
+      "note": "",
+      "area": null
+    }
+  ]
+}

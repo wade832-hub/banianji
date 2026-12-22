@@ -1,0 +1,11 @@
+{
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-5%",
+  "files": {
+    "fenqihu-railway": "fenqihu-railway.mp3",
+    "shizhuo-tea": "shizhuo-tea.mp3",
+    "alishan-forest": "alishan-forest.mp3",
+    "zhushan-morning": "zhushan-morning.mp3",
+    "mianyue-rest": "mianyue-rest.mp3"
+  }
+}

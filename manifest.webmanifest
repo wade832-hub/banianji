@@ -1,0 +1,10 @@
+{
+  "name": "半年集",
+  "short_name": "半年集",
+  "start_url": "./#today",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1F3B2D",
+  "theme_color": "#1F3B2D",
+  "lang": "zh-Hant"
+}

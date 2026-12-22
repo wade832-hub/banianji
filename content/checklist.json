@@ -1,0 +1,254 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "id": "wear",
+      "title": "穿在身上",
+      "items": [
+        {
+          "id": "wear-base",
+          "text": "排汗長袖與長褲",
+          "why": "本隊冬季衣物準備；避免穿著濕後不易乾的棉質與牛仔衣褲。",
+          "must": true
+        },
+        {
+          "id": "wear-shoes",
+          "text": "穿習慣、鞋底完整的登山鞋與襪子",
+          "why": "出發前檢查抓地與鞋況，不拿新鞋直接走長程。",
+          "must": true
+        },
+        {
+          "id": "wear-mid",
+          "text": "刷毛或化纖中層",
+          "why": "行走時依冷熱穿脫，另帶停留時穿的保暖外套。",
+          "must": true
+        },
+        {
+          "id": "wear-hat",
+          "text": "保暖帽與手套、備用手套",
+          "why": "清晨等車和停留時使用。",
+          "must": true
+        },
+        {
+          "id": "wear-shell",
+          "text": "雨衣與雨褲",
+          "why": "本隊要求兩截式雨具，放在容易拿到的位置。",
+          "must": true
+        }
+      ]
+    },
+    {
+      "id": "pack",
+      "title": "健行背包",
+      "items": [
+        {
+          "id": "pack-lamp",
+          "text": "試亮頭燈，帶相容備用電池",
+          "why": "每人攜帶，不以手機燈代替；前晚確認電量。",
+          "must": true
+        },
+        {
+          "id": "pack-warm",
+          "text": "停留用保暖外套",
+          "why": "休息或等待時可立即穿上。",
+          "must": true
+        },
+        {
+          "id": "pack-dry",
+          "text": "乾排汗衣與襪子，分袋防水",
+          "why": "濕衣物替換用，不只依靠背包套。",
+          "must": true
+        },
+        {
+          "id": "pack-cover",
+          "text": "背包套與防水內袋",
+          "why": "雨具和備用衣物分開收，乾衣另外防水。",
+          "must": true
+        },
+        {
+          "id": "pack-blanket",
+          "text": "個人保溫毯",
+          "why": "沿用隊伍風險清單，每人自備一條。",
+          "must": true
+        },
+        {
+          "id": "pack-whistle",
+          "text": "哨子",
+          "why": "放在容易拿到的地方，出發前先確認會使用。",
+          "must": true
+        },
+        {
+          "id": "pack-power",
+          "text": "手機、行動電源與充電線",
+          "why": "前晚充飽，確認手機與行動電源能正常充電。",
+          "must": true
+        },
+        {
+          "id": "pack-map",
+          "text": "領隊核對的GPX與離線底圖",
+          "why": "出發前在戶外用飛航模式實測底圖、軌跡與定位。",
+          "must": true
+        },
+        {
+          "id": "pack-permit",
+          "text": "證件及個人的核准資料離線備份",
+          "why": "領隊另核對日期、名單、核准範圍和條件；不公開全隊個資。",
+          "must": true
+        },
+        {
+          "id": "pack-medicine",
+          "text": "自己的常用藥",
+          "why": "依原本醫囑準備，必要資訊私下告知負責急救的人。",
+          "must": true
+        },
+        {
+          "id": "pack-trash",
+          "text": "衛生紙與垃圾袋",
+          "why": "垃圾帶走；不預設後段有可用廁所。",
+          "must": true
+        },
+        {
+          "id": "pack-helmet",
+          "text": "登山頭盔",
+          "why": "依風險清單建議準備，需能配戴頭燈；不代表可通過危險路段。",
+          "must": false
+        },
+        {
+          "id": "pack-poles",
+          "text": "登山杖",
+          "why": "先確認會用，上橋前收好。",
+          "must": false
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "早餐、水與午餐",
+      "items": [
+        {
+          "id": "food-water",
+          "text": "飲水暫以每人2–3公升規劃",
+          "why": "這是本隊規劃量，依個人、預報與負重再調整，不把沿線水源算進補給。",
+          "must": true
+        },
+        {
+          "id": "food-breakfast",
+          "text": "第二天可直接吃的早餐",
+          "why": "清晨帶出飯店，到沼平整隊時吃；購買店家與領取方式待確認。",
+          "must": true
+        },
+        {
+          "id": "food-lunch",
+          "text": "不用生火的午餐",
+          "why": "保留區不生火，前一晚備妥。",
+          "must": true
+        },
+        {
+          "id": "food-snack",
+          "text": "行動糧與一份備用食物",
+          "why": "沿用隊伍清單，分裝在容易拿的地方。",
+          "must": true
+        },
+        {
+          "id": "food-hot",
+          "text": "保溫瓶與熱水",
+          "why": "可自行決定攜帶量，計入飲水與背包負重。",
+          "must": false
+        }
+      ]
+    },
+    {
+      "id": "overnight",
+      "title": "過夜用品",
+      "items": [
+        {
+          "id": "overnight-wash",
+          "text": "牙刷、牙膏與個人盥洗用品",
+          "why": "飯店備品尚未確認，自備所需用品。",
+          "must": true
+        },
+        {
+          "id": "overnight-change",
+          "text": "過夜換洗衣物與睡衣",
+          "why": "與第二天健行用乾衣分開。",
+          "must": true
+        },
+        {
+          "id": "overnight-charger",
+          "text": "住宿充電器",
+          "why": "睡前完成頭燈、手機與行動電源充電。",
+          "must": true
+        },
+        {
+          "id": "overnight-booking",
+          "text": "確認飯店名稱、位置與房間安排",
+          "why": "目前待確認，由主辦人補齊。",
+          "must": true
+        }
+      ]
+    },
+    {
+      "id": "checkout",
+      "title": "清晨退房與車上物品",
+      "items": [
+        {
+          "id": "checkout-arrange",
+          "text": "確認清晨退房、行李寄放或放車上的方式",
+          "why": "第二天不返回住宿處；是否可寄放與取件方式待飯店回覆。",
+          "must": true
+        },
+        {
+          "id": "checkout-car",
+          "text": "過夜行李與返程換洗衣物留在約定位置",
+          "why": "先取出雨具、保暖乾衣、證件、早餐、水與午餐，不把健行必需品留車上。",
+          "must": true
+        },
+        {
+          "id": "checkout-key",
+          "text": "確認車鑰匙由誰保管、回程在哪裡上車",
+          "why": "三台車分組與停車位置待確認。",
+          "must": true
+        },
+        {
+          "id": "checkout-train",
+          "text": "核對觀日車次、回程停靠沼平與集合位置",
+          "why": "1月16日16:30查公告，再向車站確認實際停靠。",
+          "must": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "登山裝備",
+      "url": "https://www.ysnp.gov.tw/StaticPage/Equipment",
+      "publisher": "玉山國家公園管理處",
+      "checked": "2026-12-21"
+    },
+    {
+      "title": "自然步道／登山安全提醒",
+      "url": "https://www.forest.gov.tw/trail?ca=1",
+      "publisher": "林業及自然保育署",
+      "checked": "2026-12-21"
+    },
+    {
+      "title": "公私協力共商維護眠月線環境對策",
+      "url": "https://www.forest.gov.tw/afrch_intro/news/0066211",
+      "publisher": "林業及自然保育署（原林務局）",
+      "checked": "2026-12-21"
+    },
+    {
+      "title": "林鐵支線新版時刻表（116年1月1日起適用）",
+      "url": "https://afrch.forest.gov.tw/0000708",
+      "publisher": "阿里山林業鐵路及文化資產管理處",
+      "checked": "2026-12-21"
+    },
+    {
+      "title": "遊眠月線請注意！林鐵處重申安全規定",
+      "url": "https://afrch.forest.gov.tw/AllNews/0077271",
+      "publisher": "阿里山林業鐵路及文化資產管理處",
+      "checked": "2026-12-21"
+    }
+  ],
+  "note": "衣物、個人保溫毯、2–3公升水及裝備分裝沿用 ../../03_風險評估/眠月線風險評估與攜帶清單.md；過夜、早餐、退房為本隊行程安排。must表示本隊準備要求，不是官方最低裝備標準。來源查核日2026-12-21。"
+}

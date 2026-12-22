@@ -1,0 +1,375 @@
+{
+  "version": 1,
+  "spots": [
+    {
+      "id": "fenqihu-station",
+      "geo": {"lat":23.5057,"lng":120.6954,"source":"https://recreation.forest.gov.tw/Railway/Introduce","note":"官方林業軌道地圖所列奮起湖車站點位，原值23.505650、120.695408；車站代表點，非站房中心精測。"},
+      "name": "奮起湖車站",
+      "area": "fenqihu",
+      "day": 1,
+      "oneLine": "三面環山的「畚箕湖」，火車和便當在半山腰相遇。",
+      "story": [
+        "奮起湖海拔約1,400公尺，名字裡的湖讓人好奇。林業署的介紹說，這裡三面環山，地形像一只畚箕，早年便叫「畚箕湖」，後來才變成今天的奮起湖。站在聚落邊看周圍山勢，這個名字就比較有畫面了。",
+        "1912年阿里山林鐵通車後，運木材和載工人的列車在這裡停留，車員與乘客也趁機休息吃飯。便當就這樣跟著火車出了名。旁邊的車庫負責養護、補給，老街張羅人的午餐，一座中途站，同時照顧火車和大家的肚子。"
+      ],
+      "lookFor": [
+        "站名牌與月台",
+        "聚落周圍三面山勢"
+      ],
+      "practical": "參觀動線、月台進出及列車營運以車站當日公告為準。",
+      "audioId": "fenqihu-railway",
+      "sources": [
+        {
+          "title": "奮起湖與大凍山",
+          "url": "https://media.forest.gov.tw/video_page.php?mID=TFB-vi-098_00_03317",
+          "publisher": "林業及自然保育署影音資訊平台",
+          "checked": "2026-12-21"
+        },
+        {
+          "title": "奮起湖",
+          "url": "https://www.taiwan.net.tw/m1.aspx?id=C100_437&sNo=0001016",
+          "publisher": "交通部觀光署",
+          "checked": "2026-12-21"
+        },
+        {
+          "title": "奮起湖車庫",
+          "url": "https://tcmb.culture.tw/zh-tw/detail?id=20090302000002&indexCode=BOCH_CountryCulture_11",
+          "publisher": "文化部文化資產局／國家文化記憶庫",
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "fenqihu-old-street",
+      "geo": {"lat":23.5051,"lng":120.6952,"source":"https://chiayicamera.cyhg.gov.tw/scenes_content.aspx?cityid=\u0026classid=7\u0026sid=110","note":"嘉義縣場景簿奮起湖老街GPS定位點；老街代表點，非指定集合口。"},
+      "name": "奮起湖老街",
+      "area": "fenqihu",
+      "day": 1,
+      "oneLine": "便當、愛玉和沿山坡轉彎的五百公尺老街。",
+      "story": [
+        "奮起湖老街長約500公尺，店面貼著山坡排列，巷子忽高忽低。1912年林鐵通車後，運材與載工人的列車在此停留，吃飯的人潮養出了鐵路便當文化。今天的一盒午餐，背後其實是整座山城跟火車做生意的日子。",
+        "除了便當，官方介紹還點名樹番茄和愛玉子這些地方特產。逛起來有趣的，是同一條街裡食物和地形都很忙：這家門口接階梯，那家屋簷接著轉彎。照片裡留一點巷子的坡度，比只拍一排招牌更像奮起湖。"
+      ],
+      "lookFor": [
+        "便當與愛玉攤位",
+        "沿坡轉折的階梯和屋簷"
+      ],
+      "practical": "午餐自選；店家、價格、營業時間與集合位置待確認。",
+      "audioId": "fenqihu-railway",
+      "sources": [
+        {
+          "title": "奮起湖",
+          "url": "https://www.taiwan.net.tw/m1.aspx?id=C100_437&sNo=0001016",
+          "publisher": "交通部觀光署",
+          "checked": "2026-12-21"
+        },
+        {
+          "title": "奮起湖老街",
+          "url": "https://www.ali-nsa.net/zh-tw/attractions/detail/157",
+          "publisher": "交通部觀光署阿里山國家風景區管理處",
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "fenqihu-depot",
+      "geo": {"lat":23.5059,"lng":120.6957,"source":"https://tcmb.culture.tw/zh-tw/detail?id=20090302000002\u0026indexCode=BOCH_CountryCulture_11","note":"國家文化記憶庫奮起湖車庫古蹟點位，原值23.5058639401394、120.695744337763；非以車站點代替。"},
+      "name": "奮起湖蒸汽機車庫",
+      "area": "fenqihu",
+      "day": 1,
+      "oneLine": "木造車庫的檢修股道，門外還有加煤台與水鶴。",
+      "story": [
+        "這座車庫在2009年列為縣定古蹟，主角是一棟單層日式木造建築。火車入口約高4公尺、寬6.8公尺，裡頭以兩道檢修股道為中心，旁邊安排工具室、機器房和庫房。門開這麼大，是因為進門的客人是一整台火車頭。",
+        "車庫在1985年改作蒸汽火車展示場，2024年完成整建修復，修復主要使用紅檜，保留木榫接構件，也修好周邊的加煤台與水鶴。水鶴是蒸汽火車補水的設備，和加煤台放在一起看，就懂當年的火車為什麼要在這裡歇一歇。"
+      ],
+      "lookFor": [
+        "車庫入口與木榫接構件",
+        "加煤台、水鶴與檢修股道"
+      ],
+      "practical": "內部開放時段及當日展覽內容待確認。",
+      "audioId": "fenqihu-railway",
+      "sources": [
+        {
+          "title": "奮起湖車庫",
+          "url": "https://tcmb.culture.tw/zh-tw/detail?id=20090302000002&indexCode=BOCH_CountryCulture_11",
+          "publisher": "文化部文化資產局／國家文化記憶庫",
+          "checked": "2026-12-21"
+        },
+        {
+          "title": "奮起湖最美的古蹟「奮起湖車庫」開放標租 收件至5月20日止",
+          "url": "https://www.forest.gov.tw/park/news/0073641",
+          "publisher": "阿里山林業鐵路及文化資產管理處",
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "fenqihu-forest-trail",
+      "geo": {"lat":23.5061,"lng":120.6958,"source":"https://www.ali-nsa.net/mountain/en/trail/46","note":"奮起步道出入口B，縣道169線平交道旁；官方23°30′21.9″N、120°41′44.8″E換算；非神社或悶柴窯位置。"},
+      "name": "奮起湖森林步道",
+      "area": "fenqihu",
+      "day": 1,
+      "oneLine": "竹林裡藏著神社石基座，步道旁還留著悶柴窯。",
+      "story": [
+        "奮起步道除了竹林，還留著一座日本神社遺址。官方介紹記載，當年主奉天照大神；木造主體已消失，留下約3公尺見方的石砌基座、石階和石牆。林子看起來安靜，石頭卻記得這裡曾有人來參拜。",
+        "另一處有意思的是悶柴窯。早年奮起湖周邊有十餘座，雜木要在窯裡悶燒約20天，才成為家裡用的木炭。步道旁保存的圓形石窯約5坪大、圍牆約1公尺高。今天散步遇到的石牆，可能就是當年的生活工場。"
+      ],
+      "lookFor": [
+        "神社遺址的石基座與石階",
+        "悶柴窯的圓形石牆與窯口"
+      ],
+      "practical": "13:00–15:30自由活動；選段、開放狀態及折返位置由主辦人現場確認。",
+      "audioId": "fenqihu-railway",
+      "sources": [
+        {
+          "title": "奮起步道",
+          "url": "https://www.ali-nsa.net/zh-tw/attractions/detail/158",
+          "publisher": "交通部觀光署阿里山國家風景區管理處",
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "shizhuo-xia-trail",
+      "geo": {"lat":23.4793,"lng":120.6988,"source":"https://www.ali-nsa.net/mountain/zh-tw/trail/18","note":"霞之道出入口A（西側）；官方23°28′45.5″N、120°41′55.5″E換算；非停車點或茶園中心。"},
+      "name": "石棹霞之道",
+      "area": "shizhuo",
+      "day": 1,
+      "oneLine": "半公里木棧階梯，從竹林轉進一整坡茶園。",
+      "story": [
+        "霞之道全長約0.53公里，海拔約1,420至1,550公尺。官方專頁列單程約30分鐘，路上有沿產業道路延伸的木棧道，也有藏進竹林的階梯。短短一段會換幾次背景，茶園和竹林輪流出場。",
+        "從西側入口往上，經過竹林裡轉折爬升的階梯，視野會打開成一整坡茶園。傍晚的照片可以讓茶樹行列接上遠山，畫面裡同時有整齊的線條和起伏的山稜。我們把這一站留在午後，等的是山邊光線，雲多時也有另一種層次。"
+      ],
+      "lookFor": [
+        "竹林中的轉折木棧階梯",
+        "茶樹行列與遠方山稜"
+      ],
+      "practical": "16:00–17:40暫排散步與合照，17:40–18:00返回停車處；開放狀態、入口與停車點待確認。",
+      "audioId": "shizhuo-tea",
+      "sources": [
+        {
+          "title": "石棹步道群－霞之道",
+          "url": "https://www.ali-nsa.net/mountain/zh-tw/trail/18",
+          "publisher": "交通部觀光署阿里山國家風景區管理處",
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "shizhuo-tea-garden",
+      "geo": null,
+      "name": "石棹茶園",
+      "area": "shizhuo",
+      "day": 1,
+      "oneLine": "一千二到一千六百公尺的山坡，長出石棹的茶故事。",
+      "story": [
+        "石棹茶區海拔約1,200至1,600公尺。國家文化記憶庫記下一段種茶起源：1978年，嫁到南投松柏嶺茶農家的林家長女與夫家返山探訪，看出這裡適合種茶，建議林家試種。後來經農林單位輔導，石棹才逐步成為重要茶區。",
+        "看茶包上的春茶、冬茶，說的是採收季節。茶改場的介紹指出，春茶經過秋冬休養，芽葉較肥壯；冬茶做成清香型烏龍，常有細膩、少苦澀的表現。這是一般季節差異，杯裡的味道還會隨茶區與製法改變，喝兩款比背形容詞有趣。"
+      ],
+      "lookFor": [
+        "沿坡排列的茶樹行列",
+        "茶品包裝上的產地與採收季節"
+      ],
+      "practical": "本次看霞之道周邊茶園，不另加走整條茶之道；購茶與試喝店家待確認。",
+      "audioId": "shizhuo-tea",
+      "sources": [
+        {
+          "title": "嘉義縣竹崎鄉「石棹茶」的起源",
+          "url": "https://tcmb.culture.tw/zh-tw/detail?id=331008&indexCode=Culture_Event",
+          "publisher": "國立臺灣工藝研究發展中心／國家文化記憶庫",
+          "checked": "2026-12-21"
+        },
+        {
+          "title": "如何鑑別茶葉：春茶、夏茶、秋茶和冬茶",
+          "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=7173&print=Y",
+          "publisher": "農業部／茶及飲料作物改良場",
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "alishan-station",
+      "geo": {"lat":23.51,"lng":120.8042,"source":"https://zh.wikipedia.org/wiki/阿里山車站","note":"阿里山車站條目現址點位，原值23.509983220275636、120.80421947599999；非沼平舊阿里山站。"},
+      "name": "阿里山車站",
+      "area": "alishan",
+      "day": 1,
+      "oneLine": "海拔二千二百一十六公尺，山上醒目的木造大站。",
+      "story": [
+        "現在的阿里山車站海拔2,216公尺，2007年9月啟用。林業署介紹它是全臺鐵路最大的木造車站建築體。看站房時，目光可以從屋頂往下移到木構空間：同樣是山上車站，這一座的尺度特別大，很有大站的架勢。",
+        "阿里山鐵路早期的終點在今天的沼平。1914年鐵路延伸到那裡，當時站名也叫阿里山。翻老照片看到「阿里山車站」，得連年代一起看，才知道照片裡是哪一座。今天兩座車站的名字，剛好讓人對照不同時期的山上中心。"
+      ],
+      "lookFor": [
+        "大尺度木造站房與屋頂",
+        "站名牌與站房立面"
+      ],
+      "practical": "2027年起適用新版支線時刻表；祝山開車時間於乘車前一日16:30公告。",
+      "audioId": "alishan-forest",
+      "sources": [
+        {
+          "title": "阿里山林業鐵路",
+          "url": "https://recreation.forest.gov.tw/Forestry/FR?typ=11&typ_id=0900041",
+          "publisher": "林業及自然保育署／台灣山林悠遊網",
+          "checked": "2026-12-21"
+        },
+        {
+          "title": "阿里山人的記憶故事（一）",
+          "url": "https://chiayi.forest.gov.tw/0000643",
+          "publisher": "林業及自然保育署嘉義分署",
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "zhaoping-station",
+      "geo": {"lat":23.5144,"lng":120.8138,"source":"https://en.wikipedia.org/wiki/Zhaoping_railway_station","note":"沼平車站條目車站點位，原值23.514389、120.813806；非沼平公園中心。"},
+      "name": "沼平車站",
+      "area": "alishan",
+      "day": 2,
+      "oneLine": "老林場的終點站，換上二〇一三年啟用的挑高木站房。",
+      "story": [
+        "沼平的站史從1914年說起：那年3月14日，鐵路終點延伸到當時的阿里山車站，也就是今天的沼平。周邊的「沼之平」聚落隨林業和鐵路發展，木材運輸與人的生活都靠著這個終點站連在一起。",
+        "眼前站房則是2013年啟用的版本，採挑高木造結構與環抱建築的做法，裡面設有展示區和商店街。百年是站的歷史，木頭建築的年代得另外算。抬頭看挑高的空間，再對照老站故事，就看得出這裡一直在換模樣。"
+      ],
+      "lookFor": [
+        "挑高木造結構",
+        "站內歷史展示與老照片"
+      ],
+      "practical": "祝山回程是否停靠沼平待確認；沼平是本隊集合及預定返回點，非全天候救援站。",
+      "audioId": "alishan-forest",
+      "sources": [
+        {
+          "title": "阿里山人的記憶故事（一）",
+          "url": "https://chiayi.forest.gov.tw/0000643",
+          "publisher": "林業及自然保育署嘉義分署",
+          "checked": "2026-12-21"
+        },
+        {
+          "title": "阿里山林業鐵路",
+          "url": "https://recreation.forest.gov.tw/Forestry/FR?typ=11&typ_id=0900041",
+          "publisher": "林業及自然保育署／台灣山林悠遊網",
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "zhushan-sunrise",
+      "geo": {"lat":23.5103,"lng":120.8238,"source":"https://chiayicamera.cyhg.gov.tw/scenes_content.aspx?cityid=\u0026classid=6\u0026sid=106","note":"嘉義縣場景簿祝山觀日平台GPS定位點，指祝山車站前平台；非小笠原山觀景台。"},
+      "name": "祝山觀日平台",
+      "area": "zhushan",
+      "day": 2,
+      "oneLine": "觀日平台的山稜剪影，旁邊是臺灣海拔最高的車站。",
+      "story": [
+        "祝山車站海拔2,451公尺，是臺灣鐵路最高點，觀日平台就在站前。祝山觀日鐵路在1986年1月13日通車，是林鐵第一條由國人自行規劃建造的觀光路線。這條支線的工作很單純：把一車還沒睡醒的人送去看天亮。",
+        "早年遊客靠山徑上祝山，後來有專用林道接駁；阿里山公路通車後人潮增加，才進一步興建觀日鐵路。所以清晨搭車，本身就是這段觀光史的一部分。平台上除了等太陽，也能看山稜從深色剪影漸漸分出前後，雲邊的顏色一點一點變。"
+      ],
+      "lookFor": [
+        "平台前的山稜與晨光",
+        "祝山車站與弧形月台"
+      ],
+      "practical": "觀日步道公告2026-11-01至2027-10-31封閉；步行替代路線須另查，不套用舊攻略。",
+      "audioId": "zhushan-morning",
+      "sources": [
+        {
+          "title": "睽違三年《再現祝山》 阿里山林鐵創下五個第一",
+          "url": "https://www.forest.gov.tw/news/0072636",
+          "publisher": "阿里山林業鐵路及文化資產管理處",
+          "checked": "2026-12-21"
+        },
+        {
+          "title": "阿里山林業鐵路",
+          "url": "https://recreation.forest.gov.tw/Forestry/FR?typ=11&typ_id=0900041",
+          "publisher": "林業及自然保育署／台灣山林悠遊網",
+          "checked": "2026-12-21"
+        },
+        {
+          "title": "祝山觀日平台",
+          "url": "https://chiayicamera.cyhg.gov.tw/scenes_content.aspx?cityid=&classid=6&sid=106",
+          "publisher": "嘉義縣政府文化觀光局",
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "mianyue-tashan",
+      "geo": {"lat":23.5351,"lng":120.7957,"source":"https://www.forest.gov.tw/UserFiles/001/Images/web/communication_11502.pdf#page=19","note":"林業署115年2月通訊點位表第19頁序號907「眠月線／塔山車站」WGS84點，原值23.53512、120.79572；車站命名之標示牌點，非塔山山頂或站房中心精測。"},
+      "name": "眠月線塔山車站",
+      "area": "mianyue",
+      "day": 2,
+      "oneLine": "停駛運材線上的舊站牌，背後是一九一五年的林場鐵路。",
+      "story": [
+        "走到塔山車站，眼前的舊站牌連著眠月線的運材歷史。這條鐵路最初建於1915年，全長9.2公里，穿行海拔2,000公尺以上的山林；1983年2月11日，重建後改以觀光鐵路通車。今天的健行路，曾經載過木材，也載過看石猴的遊客。",
+        "「眠月」還有個命名傳說。嘉義市文化局建檔的故事說，1906年河合鈰太郎考察石鼓盤溪，夜宿樹旁大石，看月亮、聽流水，於是取了這個名字。故事很適合休息時聽，路況仍得另外判斷；這裡是本隊評估點，沒有火車可搭回去。"
+      ],
+      "lookFor": [
+        "安全休息處看得到的舊站牌",
+        "領隊核對的路線與回程時間"
+      ],
+      "practical": "09:30為原暫估評估時間；若尚未抵達也要評估。廁所可用性待確認。",
+      "audioId": "mianyue-rest",
+      "sources": [
+        {
+          "title": "林鐵支線 新版時刻表（116年1月1日起適用）",
+          "url": "https://afrch.forest.gov.tw/0000708",
+          "publisher": "阿里山林業鐵路及文化資產管理處",
+          "checked": "2026-12-21"
+        },
+        {
+          "title": "河合博士旌功碑與眠月命名故事",
+          "url": "https://tcmb.culture.tw/zh-tw/detail?id=251762&indexCode=Culture_Object",
+          "publisher": "嘉義市政府文化局／國家文化記憶庫",
+          "checked": "2026-12-21"
+        },
+        {
+          "title": "遊眠月線請注意！林鐵處重申安全規定",
+          "url": "https://afrch.forest.gov.tw/AllNews/0077271",
+          "publisher": "阿里山林業鐵路及文化資產管理處",
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "mianyue-shihou",
+      "geo": {"lat":23.556,"lng":120.8091,"source":"https://www.forest.gov.tw/UserFiles/001/Images/web/communication_11502.pdf#page=19","note":"林業署115年2月通訊點位表第19頁序號909「眠月線／石猴車站」WGS84點，原值23.55603、120.80905；車站命名之標示牌點，非序號908石猴觀景台、石猴岩或山頂，非站房中心精測。"},
+      "name": "眠月線石猴車站",
+      "area": "mianyue",
+      "day": 2,
+      "oneLine": "達摩背影變成石猴，舊照片留住地震前的巨岩輪廓。",
+      "story": [
+        "石猴原先還有個名字叫「達摩岩」：從某個角度看，像達摩祖師面壁的背影；後來又因像臺灣獼猴而稱石猴。國家攝影文化中心的藏品說明記載，1983年發展觀光時，鐵路終點調整到巨岩旁的石猴站，石頭也成了遊客專程搭車來看的主角。",
+        "1999年921地震震斷石猴頭部，掉落的岩塊砸毀下方鐵道，眠月線也因地基、隧道受損而停駛。老照片裡完整的輪廓，現在只能拿來對照。石猴是本隊規劃最遠點，並非必達；12:00最晚折返，天候、路況或體力不合適就更早回頭。"
+      ],
+      "lookFor": [
+        "安全休息處看得到的站牌",
+        "舊照片中的達摩岩與石猴輪廓"
+      ],
+      "practical": "11:30抵達、16:00回沼平均為暫估；12:00最晚折返。景點頁標示封閉，須核對許可範圍與當日管制，不代表一般開放。",
+      "audioId": "mianyue-rest",
+      "sources": [
+        {
+          "title": "臺灣寫真大觀（山岳編）34：達摩岩與石猴",
+          "url": "https://collections.culture.tw/ncop_collectionsweb/Collection?GID=MSMLMSMAMNMAMRMLME",
+          "publisher": "國立臺灣美術館／國家攝影文化中心",
+          "checked": "2026-12-21"
+        },
+        {
+          "title": "林鐵支線 新版時刻表（116年1月1日起適用）",
+          "url": "https://afrch.forest.gov.tw/0000708",
+          "publisher": "阿里山林業鐵路及文化資產管理處",
+          "checked": "2026-12-21"
+        },
+        {
+          "title": "眠月石猴（目前封閉中）",
+          "url": "https://south.taiwan.net.tw/pwa/zh-tw/attraction/2097/",
+          "publisher": "交通部觀光署南區行動旅服",
+          "checked": "2026-12-21"
+        },
+        {
+          "title": "公私協力共商維護眠月線環境對策",
+          "url": "https://www.forest.gov.tw/afrch_intro/news/0066211",
+          "publisher": "林業及自然保育署（原林務局）",
+          "checked": "2026-12-21"
+        }
+      ]
+    }
+  ]
+}
